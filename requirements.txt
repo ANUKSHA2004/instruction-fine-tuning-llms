@@ -1,0 +1,12 @@
+torch
+transformers
+datasets
+accelerate
+trl
+peft
+numpy
+pandas
+matplotlib
+tqdm
+sentencepiece
+jupyter
